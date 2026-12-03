@@ -2,39 +2,15 @@ package main
 
 import (
 	"fmt"
+
+	"github.com/kodacampmain/koda-b10-go/internal/function"
+	"github.com/kodacampmain/koda-b10-go/internal/user"
+	"github.com/kodacampmain/koda-b10-go/internal/variable"
 )
 
 func main() {
-	// var hello string = "hello world"
-	// hellow := "hello world"
-	// var num int8
-	// num = 10
-	// numz := 10
-	// dec := 10.0
-	// var des float32 = 10.0
-	// isMarried := true
-
-	// const pi float32 = 3.14
-
-	// a := 1
-	// b := 2
-	// if total := a + b; total != 3 {
-	// 	fmt.Print("tidak cocok")
-	// } else {
-	// 	fmt.Printf("%d + %d = %d\n", a, b, total)
-	// 	fmt.Printf("%d / %d = %.10f", a, b, float32(a)/float32(b))
-	// }
-
-	// greet()
-	// greeting("koda")
-	// data := datadiri("Budi", 19)
-	// fmt.Println(data)
-	// angka := 1
-	// bilangan := 2
-	// angka, bilangan = swap(angka, bilangan)
-	// fmt.Println(angka, bilangan)
-	// totalHarga(1, 2, 3)
-	// totalHarga(1, 2, 3, 4, 5)
+	variable.Variable()
+	function.RunFunc()
 
 	// fmt.Println("For")
 	// for x := 1; x <= 5; x++ {
@@ -120,10 +96,12 @@ func main() {
 	// 	"age":      23,
 	// }
 
-	var jason = user{}
-	jason.username = "Jason"
-	jason.age = 23
-	jason.gender = "male"
+	var jason user.User
+	jason.Username = "Jason"
+	jason.Age = 23
+	jason.Gender = "male"
+
+	fmt.Println(jason)
 
 	// yusron := user{
 	// 	username: "yusron",
@@ -131,27 +109,3 @@ func main() {
 	// 	gender:   "male",
 	// }
 }
-
-type user struct {
-	username string
-	age      uint
-	gender   string
-}
-
-// func greet() {
-// 	fmt.Println("hello world")
-// }
-// func greeting(name string) {
-// 	fmt.Printf("Hello %s", name)
-// }
-// func datadiri(name string, age uint) string {
-// 	return fmt.Sprintf("Nama saya %s\nSaya berumur %d", name, age)
-// }
-// func swap(a, b int) (out1, out2 int) {
-// 	out1 = b
-// 	out2 = a
-// 	return out1, out2
-// }
-// func totalHarga(price ...uint) {
-// 	fmt.Println(price)
-// }
